@@ -1,0 +1,18 @@
+body {
+  background: #f5e6d3;
+  text-align: center;
+  font-family: Arial;
+  color: #5c4033;
+}
+
+h1 { color: #c96a2b; }
+
+a, button {
+  background: #c96a2b;
+  color: white;
+  padding: 10px;
+}
+
+img { width: 300px; }
+
+input { padding: 10px; }
