@@ -1,29 +1,122 @@
+<!DOCTYPE html>
 <html>
 <head>
-<title>Paper & Pen</title>
-<link rel="stylesheet" href="style.css">
+  <title>Paper & Pen</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
 <body>
 
 <h1>Paper & Pen</h1>
-<a href="#login">Login</a>
 
-<img src="stationery.jpg" width="300">
+<section id="login">
+  <h2>Login / Sign Up</h2>
+  <form id="loginForm">
+    <input id="username" placeholder="Name" required>
+    <input id="email" type="email" placeholder="Email" required>
+    <input id="password" type="password" placeholder="Password" required>
+    <button>Login</button>
+  </form>
+  <p id="loginMessage"></p>
+</section>
 
-<h2>Welcome to Our Shop</h2>
-<p>All your stationery needs in one place.</p>
-<a href="#shop">Shop Now</a>
+<nav>
+  <a href="#home">Home</a>
+  <a href="#shop">Shop Now</a>
+  <a href="#cart">Cart</a>
+  <a href="#orders">My Orders</a>
+  <a href="#about">About</a>
+</nav>
 
-<h2 id="shop">Our Products</h2>
-<p>Books | Pens | Pencils</p>
+<section id="home">
+  <img src="home.webp" alt="Stationery">
+  <h2>Welcome to Paper & Pen</h2>
+  <p>Your favourite stationery store!</p>
+  <a href="#shop"><button>Shop Now</button></a>
+</section>
 
-<h2>About Us</h2>
-<p>We provide quality stationery items.</p>
+<section id="shop">
+  <h2>Our Products</h2>
+  <div class="products">
 
-<h2 id="login">Login</h2>
-<input placeholder="Email">
-<input placeholder="Password">
-<button>Login</button>
+    <div class="product">
+      <img src="book.jpg"><h3>Notebook</h3><p>₹80</p>
+      <button class="add-cart" data-name="Notebook" data-price="80">Add to Cart</button>
+      <button class="buy-now" data-name="Notebook" data-price="80">Buy Now</button>
+    </div>
 
+    <div class="product">
+      <img src="pens.jpg"><h3>Pens</h3><p>₹50</p>
+      <button class="add-cart" data-name="Pens" data-price="50">Add to Cart</button>
+      <button class="buy-now" data-name="Pens" data-price="50">Buy Now</button>
+    </div>
+
+    <div class="product">
+      <img src="pencil.jpg"><h3>Pencils</h3><p>₹30</p>
+      <button class="add-cart" data-name="Pencils" data-price="30">Add to Cart</button>
+      <button class="buy-now" data-name="Pencils" data-price="30">Buy Now</button>
+    </div>
+
+    <div class="product">
+      <img src="eraser.jpg"><h3>Erasers</h3><p>₹20</p>
+      <button class="add-cart" data-name="Erasers" data-price="20">Add to Cart</button>
+      <button class="buy-now" data-name="Erasers" data-price="20">Buy Now</button>
+    </div>
+
+    <div class="product">
+      <img src="highlight.jpg"><h3>Highlighters</h3><p>₹60</p>
+      <button class="add-cart" data-name="Highlighters" data-price="60">Add to Cart</button>
+      <button class="buy-now" data-name="Highlighters" data-price="60">Buy Now</button>
+    </div>
+
+    <div class="product">
+      <img src="geometry.jpg"><h3>Geometry Box</h3><p>₹120</p>
+      <button class="add-cart" data-name="Geometry Box" data-price="120">Add to Cart</button>
+      <button class="buy-now" data-name="Geometry Box" data-price="120">Buy Now</button>
+    </div>
+
+    <div class="product">
+      <img src="rular.jpg"><h3>Ruler</h3><p>₹25</p>
+      <button class="add-cart" data-name="Ruler" data-price="25">Add to Cart</button>
+      <button class="buy-now" data-name="Ruler" data-price="25">Buy Now</button>
+    </div>
+
+  </div>
+</section>
+
+<section id="cart">
+  <h2>My Cart</h2>
+  <div id="cartItems">Cart is empty</div>
+  <h3 id="total">Total: ₹0</h3>
+  <button id="checkoutButton">Checkout</button>
+</section>
+
+<section id="checkout">
+  <h2>Checkout</h2>
+  <form id="checkoutForm">
+    <input id="customerName" placeholder="Full Name" required>
+    <input id="address" placeholder="Address" required>
+    <input id="phone" placeholder="Phone Number" required>
+    <button>Place Order</button>
+  </form>
+</section>
+
+<section id="confirmation">
+  <h2>Order Confirmed!</h2>
+  <p id="orderMessage"></p>
+</section>
+
+<section id="orders">
+  <h2>My Orders</h2>
+  <div id="orderList">No orders yet.</div>
+</section>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>Paper & Pen is your favourite stationery store.</p>
+</section>
+
+<footer>© 2026 Paper & Pen</footer>
+<script src="script.js"></script>
 </body>
 </html>
